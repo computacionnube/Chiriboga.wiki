@@ -1,4 +1,4 @@
-                                       RESUMEN DE LOS TEMAS PROGRAMACIÓN II
+                                    RESUMEN DE LOS TEMAS PROGRAMACIÓN II
 Nombre: Annya Marcela Chiriboga Carrión
 Fecha entrega: 13/06/2019    
 Ciclo: 4to análisis de sistemas
