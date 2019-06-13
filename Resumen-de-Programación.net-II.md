@@ -3,7 +3,7 @@ Nombre: Annya Marcela Chiriboga Carrión
 Fecha entrega: 13/06/2019    
 Ciclo: 4to análisis de sistemas
 
-                                            1.- DataGridView.
+                                             1.- DataGridView.
 
 Con el DataGridView control, puede mostrar y editar datos tabulares desde muchos tipos diferentes de orígenes de datos.
 Enlazar datos a la DataGridView control es sencillo e intuitivo y en muchos casos es tan sencillo como la configuración de la DataSource propiedad. Al enlazar a un origen de datos que contiene varias listas o tablas, establecer el DataMember propiedad en una cadena que especifica la lista o tabla para enlazar.
@@ -22,7 +22,7 @@ El DataGridView control también puede usarse en independiente modo con ningún 
 
 El DataGridView control es altamente configurable y extensible, y proporciona muchas propiedades, métodos y eventos para personalizar su apariencia y comportamiento. Si desea que la aplicación de Windows Forms para mostrar datos tabulares, considere el uso de la DataGridView control antes que otras (por ejemplo, DataGrid). Si va a mostrar una cuadrícula pequeña de valores de solo lectura, o si va a habilitar un usuario editar una tabla con millones de registros, la DataGridView control le proporcionará una solución de bajo consumo de memoria, fácilmente programable.
 
-                                                   2.- Cuadros de Dialogo.
+                                            2.- Cuadros de Dialogo.
 
 Las aplicaciones independientes tienen normalmente una ventana principal que muestra los datos principales en el que la aplicación funciona y expone la funcionalidad para procesar los datos a través de interfaz de usuario (UI) mecanismos, como las barras de menús, barras de herramientas y barras de estado. Una aplicación no trivial también puede mostrar ventanas adicionales para realizar lo siguiente:
 
@@ -43,7 +43,7 @@ Windows Presentation Foundation (WPF) le permite crear varios tipos de cuadros d
 Cuadros de mensaje
 Un cuadro de mensaje es un cuadro de diálogo que puede usarse para mostrar información textual y permitir a los usuarios tomar decisiones con los botones. En la siguiente figura se muestra un cuadro de mensaje que muestra información de texto, realiza una pregunta y proporciona tres botones al usuario para responderla.
 
-                                                        3.- Base de Datos
+                                              3.- Base de Datos
 
 Se llama base de datos, o también banco de datos, a un conjunto de información perteneciente a un mismo contexto, ordenada de modo sistemático para su posterior recuperación, análisis y/o transmisión. Existen actualmente muchas formas de bases de datos, que van desde una biblioteca hasta los vastos conjuntos de datos de usuarios de una empresa de telecomunicaciones.
 
@@ -71,7 +71,7 @@ Según su variabilidad. Conforme a los procesos de recuperación y preservación
       •	Especializadas. Bases de datos de información hiper_especializada o técnica, pensadas a partir de las necesidades 
         puntuales de un público determinado que consume dicha información.
 
-                                         4.-  Sistema Gestor de Base de Datos (SGBD)
+                                    4.-  Sistema Gestor de Base de Datos (SGBD)
 
 Un Sistema de Gestión de Bases de Datos (SGBD1) consiste en una colección de datos interrelacionados y un conjunto de programas para acceder a los mismos. Esta definición es prácticamente idéntica a la que se dio anteriormente de Sistema de Información, de hecho normalmente en el núcleo de un SI se sitúa un SGBD. 
 
@@ -83,7 +83,7 @@ Un SGBD permite el almacenamiento, manipulación y consulta de datos pertenecien
         
 En lugar de primarse la visualización de toda la información, el objetivo fundamental es permitir consultas complejas, cuya resolución está optimizada, expresadas mediante un lenguaje formal. El almacenamiento de los datos se hace de forma eficiente aunque oculta para el usuario y normalmente tiene, al contrario de lo que ocurre con las hojas de cálculo, poco que ver con la estructura con la que los datos se presentan al usuario. El acceso concurrente de múltiples usuarios autorizados a los datos, realizando operaciones de actualización y consulta de los mismos garantizando la ausencia de problemas de seguridad (debidos a accesos no autorizados) o integridad (pérdida de datos por el intento de varios usuarios de acceder al mismo fichero al mismo tiempo.
 
-                                                        5. Arquitectura
+                                               5. Arquitectura
 
 Mostramos los tres principales niveles que presentan las bases de datos.
 Los usuarios no tienen por qué conocer como están organizados y almacenados los datos. 
@@ -106,7 +106,7 @@ Estos tres niveles de visión de usuarios los proporcionan los sistemas gestores
 
 Una base de datos específica tiene un único nivel interno y un único nivel conceptual pero puede tener varios niveles externos. 
 
-                                                 6. Arquitectura Cliente Servidor
+                                              6. Arquitectura Cliente Servidor
 
 Esta arquitectura consiste básicamente en un cliente que realiza peticiones a otro programa (el servidor) que le da respuesta. Aunque esta idea se puede aplicar a programas que se ejecutan sobre una sola computadora es más ventajosa en un sistema operativo multiusuario distribuido a través de una red de computadoras. La interacción cliente-servidor es el soporte de la mayor parte de la comunicación por redes. Ayuda a comprender las bases sobre las que están construidos los algoritmos distribuidos.
 
