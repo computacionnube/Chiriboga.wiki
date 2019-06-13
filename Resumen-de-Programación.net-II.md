@@ -1,9 +1,9 @@
-                                                RESUMEN DE LOS TEMAS PROGRAMACIÓN II
+                                       RESUMEN DE LOS TEMAS PROGRAMACIÓN II
 Nombre: Annya Marcela Chiriboga Carrión
 Fecha entrega: 13/06/2019    
 Ciclo: 4to análisis de sistemas
 
-                                              1.- DataGridView.
+                                            1.- DataGridView.
 
 Con el DataGridView control, puede mostrar y editar datos tabulares desde muchos tipos diferentes de orígenes de datos.
 Enlazar datos a la DataGridView control es sencillo e intuitivo y en muchos casos es tan sencillo como la configuración de la DataSource propiedad. Al enlazar a un origen de datos que contiene varias listas o tablas, establecer el DataMember propiedad en una cadena que especifica la lista o tabla para enlazar.
